@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Jogo da Velha</title>
+</head>
+<body>
+    <h1>Jogo da Velha</h1>
+
+    <div class="tabuleiro" id="tabuleiro"></div>
+
+    <div class="jogador">
+        <label>Jogador:</label>
+        <span id="jogador-selecionado"></span>
+    </div>
+
+    <div class="vencedor">
+        <label>Vencedor:</label>
+        <span id="vencedor-selecionado"></span>
+    </div>
+
+    <div>
+        <button class="reiniciar-button" type="button" onclick="reiniciar()">
+            <img src="reiniciar.png" alt="Reiniciar">
+        </button>
+    </div>
+
+    <script src="jogo.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+body {
+    background-color: #1b1c1d;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: #ffffff;
+    margin-bottom: 24px;
+}
+
+.tabuleiro {
+    display: grid;
+    grid-template-columns: repeat(3, 80px);
+    gap: 5px;
+    justify-content: center;
+    width: 250px;
+    margin: 0 auto 20px;
+}
+
+.quadrado {
+    width: 80px;
+    height: 80px;
+    background: #ffffff;
+    color: #1b1c1d;
+    border: 1px solid #cbd5e1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 8px;
+    user-select: none;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+}
+
+.quadrado:hover:not(.quadrado-escolhido) {
+    background: #f1f5f9;
+    border-color: #94a3b8;
+    transform: translateY(-1px);
+}
+
+.quadrado.quadrado-escolhido {
+    cursor: default;
+    background: #1f2328;
+    border-color: #475569;
+    color: #f1f5f9;
+}
+
+.quadrado.quadrado-vencedor {
+    background: rgba(25, 224, 92, 0.25);
+    border-color: #19e05c;
+    color: #ffffff;
+}
+
+.jogador, .vencedor {
+    font-size: 28px;
+    margin-top: 10px;
+}
+
+.reiniciar-button {
+    margin-top: 20px;
+    padding: 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+}
+
+.reiniciar-button:hover {
+    transform: scale(1.1);
+}
+
+.reiniciar-button img {
+    width: 50px;
+    height: 50px;
+}
